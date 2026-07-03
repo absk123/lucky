@@ -3,3 +3,4 @@ resource "azurerm_resource_group" "example" {
   name     = each.value.n
   location = each.value.l
 }
+
